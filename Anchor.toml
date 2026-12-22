@@ -1,0 +1,22 @@
+[toolchain]
+anchor_version = "1.2.2"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+nexward = "DSrnoduZTxSLaDPeTpFSPeGZqu4YvSZ4W8mpta5C8HEW"
+
+[programs.devnet]
+nexward = "DSrnoduZTxSLaDPeTpFSPeGZqu4YvSZ4W8mpta5C8HEW"
+
+[programs.mainnet]
+nexward = "DSrnoduZTxSLaDPeTpFSPeGZqu4YvSZ4W8mpta5C8HEW"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "cargo test -p nexward-tests"
