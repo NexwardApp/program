@@ -33,7 +33,8 @@ There is no admin instruction, no pause and no setter.
 | Vault, seeds `["vault"]` | `WbLyHDSDkNR29kRKPCk6KsWPXytj52B6bApWFCcwjCp` |
 | Cause, the EFF's published Solana address, a constant in the code | `7q6i7ohv1hkXTMk4maUSFkyBFTNivyQtvBxCEQnPR821` |
 
-The coin's mint joins this table when the vault names it.
+The program runs on Solana's development network, where the vault has named the coin
+`HxVmnqTYccHUuSTSvmwvHm89WyvkQmhv5tSiug38xKxf`. The program and vault addresses are the same on every cluster.
 
 ## Build and test
 
